@@ -1,5 +1,7 @@
 # How Many Fields? 🏟️
 
+**🌐 Live Demo: [https://getoutofthatgarden.github.io/Sports-Field-Area-Calculator/](https://getoutofthatgarden.github.io/Sports-Field-Area-Calculator/)**
+
 A fun, interactive web application that helps you visualize large areas by converting square meters into relatable sports venues. 
 
 Ever wondered what 100,000 square meters actually looks like? Instead of trying to imagine abstract numbers, this app tells you exactly how many American Football fields, NBA Basketball courts, or Olympic Swimming pools that equates to—complete with a dynamic visual grid!
