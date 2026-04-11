@@ -1,0 +1,5 @@
+{
+  "name": "Sports Field Area Calculator",
+  "description": "Visualize the size of any area by converting it into the number of sports pitches (e.g., 'How many football fields is that?').",
+  "requestFramePermissions": []
+}
